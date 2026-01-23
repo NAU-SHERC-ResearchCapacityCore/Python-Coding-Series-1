@@ -1,0 +1,5 @@
+- Slides 1 ([Create a copy in Google Colab](https://colab.research.google.com/github/NAU-SHERC-ResearchCapacityCore/Python-Coding-Series-1/blob/main/slides/slides1.ipynb))
+- Slides 2 ([Create a copy in Google Colab](https://colab.research.google.com/github/NAU-SHERC-ResearchCapacityCore/Python-Coding-Series-1/blob/main/slides/slides2.ipynb))
+- Slides 3 ([Create a copy in Google Colab](https://colab.research.google.com/github/NAU-SHERC-ResearchCapacityCore/Python-Coding-Series-1/blob/main/slides/slides3.ipynb))
+- Slides 4 ([Create a copy in Google Colab](https://colab.research.google.com/github/NAU-SHERC-ResearchCapacityCore/Python-Coding-Series-1/blob/main/slides/slides4.ipynb))
+- Slides 5 ([Create a copy in Google Colab](https://colab.research.google.com/github/NAU-SHERC-ResearchCapacityCore/Python-Coding-Series-1/blob/main/slides/slides5.ipynb))
